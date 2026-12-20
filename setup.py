@@ -10,6 +10,8 @@ with open(this_directory / "requirements.txt") as fid:
     requirements = [str(r) for r in pkg_resources.parse_requirements(fid)]
 
 setuptools.setup(
+    license="LicenseRef-MITNC-1.0",
+    license_files=["LICENSE"],
     name="mlx-llm-server",
     version="0.1.10",
     author="anchen",
@@ -18,7 +20,6 @@ setuptools.setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/mzbac/mlx-llm",
-    license="MIT",
     install_requires=requirements,
     package_dir={"": "."},
     packages=setuptools.find_packages(where="."),
